@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en-US" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How do SPV bridges defend against fake Bitcoin blocks? PoW</title>
+<meta name="description" content="SPV bridges defend against fake Bitcoin blocks by checking proof of work, header links, deposit proofs and confirmations before a bridge releases tokens.">
+<link rel="canonical" href="https://cryptoworldtoday.github.io/spv-bridges-reject-forged-bitcoin-headers-through-proof-of-work/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#ffffff">
+<meta name="author" content="The Coin Wire Editorial"><meta property="og:type" content="article">
+<meta property="og:site_name" content="The Coin Wire">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="SPV bridges reject forged Bitcoin headers through proof of work">
+<meta property="og:description" content="SPV bridges defend against fake Bitcoin blocks by checking proof of work, header links, deposit proofs and confirmations before a bridge releases tokens.">
+<meta property="og:url" content="https://cryptoworldtoday.github.io/spv-bridges-reject-forged-bitcoin-headers-through-proof-of-work/">
+<meta property="og:image" content="https://cryptoworldtoday.github.io/assets/covers/spv-bridges-reject-forged-bitcoin-headers-through-proof-of-work-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SPV bridges reject forged Bitcoin headers through proof of work"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SPV bridges reject forged Bitcoin headers through proof of work">
+<meta name="twitter:description" content="SPV bridges defend against fake Bitcoin blocks by checking proof of work, header links, deposit proofs and confirmations before a bridge releases tokens.">
+<meta property="article:published_time" content="2026-11-28T16:57:34+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@700&amp;family=Inter:wght@400;500;600;700&amp;family=Martian+Mono:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="/assets/saff387dd05.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Coin Wire" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://cryptoworldtoday.github.io/spv-bridges-reject-forged-bitcoin-headers-through-proof-of-work/#webpage",
+      "url": "https://cryptoworldtoday.github.io/spv-bridges-reject-forged-bitcoin-headers-through-proof-of-work/",
+      "name": "How do SPV bridges defend against fake Bitcoin blocks? PoW",
+      "isPartOf": {
+        "@id": "https://cryptoworldtoday.github.io/#website"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://cryptoworldtoday.github.io/spv-bridges-reject-forged-bitcoin-headers-through-proof-of-work/#article",
+      "headline": "SPV bridges reject forged Bitcoin headers through proof of work",
+      "isAccessibleForFree": true,
+      "description": "SPV bridges defend against fake Bitcoin blocks by checking proof of work, header links, deposit proofs and confirmations before a bridge releases tokens.",
+      "datePublished": "2026-11-28T16:57:34+00:00",
+      "dateModified": "2026-11-28T16:57:34+00:00",
+      "url": "https://cryptoworldtoday.github.io/spv-bridges-reject-forged-bitcoin-headers-through-proof-of-work/",
+      "mainEntityOfPage": {
+        "@id": "https://cryptoworldtoday.github.io/spv-bridges-reject-forged-bitcoin-headers-through-proof-of-work/#webpage"
+      },
+      "inLanguage": "en-US",
+      "author": {
+        "@id": "https://cryptoworldtoday.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://cryptoworldtoday.github.io/#org"
+      },
+      "wordCount": 902,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoworldtoday.github.io/assets/covers/spv-bridges-reject-forged-bitcoin-headers-through-proof-of-work-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoworldtoday.github.io/assets/covers/spv-bridges-reject-forged-bitcoin-headers-through-proof-of-work-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoworldtoday.github.io/assets/covers/spv-bridges-reject-forged-bitcoin-headers-through-proof-of-work-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cryptoworldtoday.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "SPV bridges reject forged Bitcoin headers through proof of work",
+          "item": "https://cryptoworldtoday.github.io/spv-bridges-reject-forged-bitcoin-headers-through-proof-of-work/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://cryptoworldtoday.github.io/#org",
+      "name": "The Coin Wire",
+      "url": "https://cryptoworldtoday.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cryptoworldtoday.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cryptoworldtoday.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://cryptoworldtoday.github.io/editorial-policy/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://cryptoworldtoday.github.io/#website",
+      "name": "The Coin Wire",
+      "url": "https://cryptoworldtoday.github.io/",
+      "publisher": {
+        "@id": "https://cryptoworldtoday.github.io/#org"
+      },
+      "inLanguage": "en-US",
+      "description": "Crypto news on Bitcoin, Ethereum, DeFi, stablecoins, exchanges, regulation and protocol upgrades: what changed, and what comes next."
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s9b3a437" href="#main">Jump to content</a>
+<header class="s41cdb95">
+  <div class="s73f8009 sc0b118d">
+    <a class="s136bf07" href="/">The Coin Wire</a>
+    <p class="s275f137">Crypto moves, protocols and policy</p>
+  </div>
+</header>
+
+<main id="main">
+<article class="s73f8009 s3d33b4c">
+  <div class="s6467b8e">
+    <header class="sf2736e8">
+      <h1>SPV bridges reject forged Bitcoin headers through proof of work</h1>
+<p class="s49052b3">SPV bridges defend against fake Bitcoin blocks by checking proof of work, header links, deposit proofs and confirmations before a bridge releases tokens.</p>      <p class="s8a437af s4327f24"><span>By The Coin Wire Editorial</span><time datetime="2026-11-28T16:57:34+00:00">Nov 28, 2026 · 16:57 UTC</time><span>5 min read</span></p>
+    </header>
+<figure class="sa67c37c"><img width="1200" height="630" fetchpriority="high" class="sbc2bd0b" src="/assets/covers/spv-bridges-reject-forged-bitcoin-headers-through-proof-of-work.jpg" alt="SPV bridges reject forged Bitcoin headers through proof of work"></figure>    <div class="s2d06d8e"><p>SPV bridges defend against fake Bitcoin blocks by accepting only proof-of-work-valid headers linked to a known checkpoint, waiting for confirmations and verifying a deposit’s Merkle proof. A fabricated header cannot pass those checks just because someone submits it to the bridge.</p>
+<p>Consider an illustrative deposit intended to release tokens on Polygon. The bridge needs evidence that the Bitcoin transaction appears in a block, and that the block sits deep enough in the accepted Bitcoin chain. TeleSwap uses a Bitcoin relay for this verification; for the user, the <a href="https://paragraph.com/@penig61009/how-can-smart-contracts-read-bitcoin-transactions-proof" rel="noopener">teleswap cross-chain swap</a> path makes token release depend on evidence accepted by the relay, rather than a submitter’s claim.</p>
+<h2>What happens when someone submits a fake header?</h2>
+<p>An on-chain Bitcoin relay checks each header’s proof of work before it considers the block part of a valid chain. A Bitcoin header is 80 bytes: version, previous block hash, Merkle root, timestamp, nBits target and nonce. The relay hashes that header and checks whether the result is at or below the target encoded by nBits. A hash above the target fails, regardless of who submitted it.</p>
+<p>That rule makes a fake block costly to create. A miner cannot choose a convenient hash directly; they must try header values until the hash meets the target. The target changes with Bitcoin’s difficulty, which retargets every 2016 blocks. A relay must check that the target is appropriate for the header’s position in the chain, rather than trusting a submitter’s stated difficulty.</p>
+<p>Passing the hash check is not enough. Each header’s previous-hash field must point to its parent, so changing an old header breaks the links to later headers. When competing branches exist, the relay follows the branch with the most cumulative work, not simply the branch with more headers or the latest submission. This is the main defense against a short, cheap-looking chain built to justify a false deposit.</p>
+<p>Relay contracts also have to start somewhere. Each is bootstrapped from a hard-coded starting header and difficulty; later proof-of-work checks chain back to that checkpoint. The checkpoint is therefore a trust assumption that must be verified. If it is wrong, the relay’s later checks can faithfully extend the wrong history.</p>
+<h2>How does the relay check the deposit?</h2>
+<p>A Merkle proof shows that a transaction is included in the block committed to by a header’s Merkle root. The submitter supplies the transaction and the branch of hashes needed to reconstruct that root. If the computed root matches the header, the relay can confirm inclusion without receiving every transaction in the block.</p>
+<p>That is the simplified payment verification (SPV) idea described in section 8 of <em>Bitcoin: A Peer-to-Peer Electronic Cash System</em>: keep block headers and use a Merkle branch to connect a transaction to one of them. The Bitcoin Developer Reference describes the header fields and nBits target. Compared with a full Bitcoin node, an SPV relay handles less data and can verify inclusion efficiently. It does not independently validate every transaction and block rule that a full node checks.</p>
+<p>In the Polygon deposit case, TeleSwap’s relay first needs the header chain, then a Merkle proof tying the deposit transaction to one header’s root. It also applies a depth rule: the deposit block must have a required number of accepted blocks after it before the bridge honors the transaction. TeleportDAO’s bridge flow uses the relay’s accepted proof as the basis for releasing teleBTC, rather than treating transaction inclusion alone as final.</p>
+<h2>What would a deep fake deposit cost?</h2>
+<p>For a deposit six blocks deep, an attacker trying to make a false branch accepted must produce valid proof of work and build enough cumulative work to overtake the honest branch. In the simple case, that means mining six valid blocks faster than the whole network adds its blocks, while also catching up if the honest chain keeps growing.</p>
+<p>Each block requires hashing at the target difficulty, so the attacker competes against the network’s combined mining power. While the attacker spends that capacity on a private branch, honest miners can earn the block rewards on the public chain. The deeper the deposit becomes, the more work the attacker needs to replace it. Six confirmations raise the cost; they do not make a reorganization mathematically impossible.</p>
+<p>The comparison is with trusting a single submitter or an external observer, which can be faster but asks the bridge to rely on that party’s report. An SPV relay instead makes proof of work, chain links, accumulated work, depth and transaction inclusion visible to the contract. Its trade-off is that users still rely on the relay’s checkpoint and its implementation of Bitcoin’s header rules; SPV also inherits the whitepaper’s warning that it is more vulnerable when an attacker overpowers the honest network.</p>
+<h2>Related</h2>
+<h3>What is a Bitcoin light client?</h3>
+<p>A Bitcoin light client keeps headers and uses Merkle proofs to check transaction inclusion without downloading and validating the entire chain like a full node.</p>
+<h3>What is a Merkle proof in a Bitcoin block?</h3>
+<p>A Merkle proof is a set of sibling hashes that lets a verifier recompute the block’s Merkle root and test whether a transaction is included.</p>
+<h3>Who submits Bitcoin headers to a relay contract?</h3>
+<p>Relayers or other participants submit headers and transaction proofs, but the contract’s checks determine whether the evidence is accepted. The signal to watch is whether the relay validates the checkpoint, expected targets, chainwork, deposit depth and Merkle inclusion before the bridge releases tokens.</p></div>
+    <aside class="sed6d416">
+      <h2 class="sbeb5acb">Related coverage</h2>
+      <ul class="s5ae0a65 seafdcec">
+<li class="sc1f35f8"><a class="s48db07b" href="/how-to-watch-a-sui-address-for-incoming-bridged-tokens/">How to Watch a Sui Address for Incoming Bridged Tokens</a></li><li class="sc1f35f8"><a class="s48db07b" href="/mev-makes-visible-swaps-vulnerable-to-worse-fills/">MEV Makes Visible Swaps Vulnerable to Worse Fills</a></li><li class="sc1f35f8"><a class="s48db07b" href="/wrong-network-crypto-recovery-depends-on-who-controls-the-key/">Wrong-network crypto: recovery depends on who controls the key</a></li><li class="sc1f35f8"><a class="s48db07b" href="/bridge-confirmation-waits-chain-by-chain/">Bridge confirmation waits, chain by chain</a></li>      </ul>
+    </aside>
+  </div>
+</article>
+</main>
+
+<footer class="s3edd5fd">
+  <div class="s73f8009 sac49ac1">
+    <p class="s3094be9">The Coin Wire</p>
+    <nav class="sf5cfcf5" aria-label="Site"><a href="/">Home</a><a href="/about/">About us</a><a href="/privacy/">Privacy policy</a><a href="/archive/">All articles</a><a href="/editorial-policy/">Editorial policy</a></nav>
+    <p class="s3c435f0">Independent crypto coverage, for information only.</p>
+    <p class="s8a1bb45">© 2026 The Coin Wire</p>
+  </div>
+</footer>
+</body>
+</html>
