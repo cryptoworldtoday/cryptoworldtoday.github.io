@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en-US" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How OP_RETURN stores data in Bitcoin transactions</title>
+<meta name="description" content="How does OP_RETURN store data in a Bitcoin transaction? It pushes bytes into an unspendable output, with relay policy, transaction size and fees setting practical limits.">
+<link rel="canonical" href="https://cryptoworldtoday.github.io/op-return-data-stays-outside-bitcoins-spendable-utxos/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#ffffff">
+<meta name="author" content="The Coin Wire Editorial"><meta property="og:type" content="article">
+<meta property="og:site_name" content="The Coin Wire">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="OP_RETURN data stays outside Bitcoin’s spendable UTXOs">
+<meta property="og:description" content="How does OP_RETURN store data in a Bitcoin transaction? It pushes bytes into an unspendable output, with relay policy, transaction size and fees setting practical limits.">
+<meta property="og:url" content="https://cryptoworldtoday.github.io/op-return-data-stays-outside-bitcoins-spendable-utxos/">
+<meta property="og:image" content="https://cryptoworldtoday.github.io/assets/covers/op-return-data-stays-outside-bitcoins-spendable-utxos-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="OP_RETURN data stays outside Bitcoin’s spendable UTXOs"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OP_RETURN data stays outside Bitcoin’s spendable UTXOs">
+<meta name="twitter:description" content="How does OP_RETURN store data in a Bitcoin transaction? It pushes bytes into an unspendable output, with relay policy, transaction size and fees setting practical limits.">
+<meta property="article:published_time" content="2026-11-30T09:36:37+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@700&amp;family=Inter:wght@400;500;600;700&amp;family=Martian+Mono:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="/assets/saff387dd05.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Coin Wire" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://cryptoworldtoday.github.io/op-return-data-stays-outside-bitcoins-spendable-utxos/#webpage",
+      "url": "https://cryptoworldtoday.github.io/op-return-data-stays-outside-bitcoins-spendable-utxos/",
+      "name": "How OP_RETURN stores data in Bitcoin transactions",
+      "isPartOf": {
+        "@id": "https://cryptoworldtoday.github.io/#website"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://cryptoworldtoday.github.io/op-return-data-stays-outside-bitcoins-spendable-utxos/#article",
+      "headline": "OP_RETURN data stays outside Bitcoin’s spendable UTXOs",
+      "isAccessibleForFree": true,
+      "description": "How does OP_RETURN store data in a Bitcoin transaction? It pushes bytes into an unspendable output, with relay policy, transaction size and fees setting practical limits.",
+      "datePublished": "2026-11-30T09:36:37+00:00",
+      "dateModified": "2026-11-30T09:36:37+00:00",
+      "url": "https://cryptoworldtoday.github.io/op-return-data-stays-outside-bitcoins-spendable-utxos/",
+      "mainEntityOfPage": {
+        "@id": "https://cryptoworldtoday.github.io/op-return-data-stays-outside-bitcoins-spendable-utxos/#webpage"
+      },
+      "inLanguage": "en-US",
+      "author": {
+        "@id": "https://cryptoworldtoday.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://cryptoworldtoday.github.io/#org"
+      },
+      "wordCount": 970,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoworldtoday.github.io/assets/covers/op-return-data-stays-outside-bitcoins-spendable-utxos-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoworldtoday.github.io/assets/covers/op-return-data-stays-outside-bitcoins-spendable-utxos-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoworldtoday.github.io/assets/covers/op-return-data-stays-outside-bitcoins-spendable-utxos-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cryptoworldtoday.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "OP_RETURN data stays outside Bitcoin’s spendable UTXOs",
+          "item": "https://cryptoworldtoday.github.io/op-return-data-stays-outside-bitcoins-spendable-utxos/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://cryptoworldtoday.github.io/#org",
+      "name": "The Coin Wire",
+      "url": "https://cryptoworldtoday.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cryptoworldtoday.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cryptoworldtoday.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://cryptoworldtoday.github.io/editorial-policy/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://cryptoworldtoday.github.io/#website",
+      "name": "The Coin Wire",
+      "url": "https://cryptoworldtoday.github.io/",
+      "publisher": {
+        "@id": "https://cryptoworldtoday.github.io/#org"
+      },
+      "inLanguage": "en-US",
+      "description": "Crypto news on Bitcoin, Ethereum, DeFi, stablecoins, exchanges, regulation and protocol upgrades: what changed, and what comes next."
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s9b3a437" href="#main">Jump to content</a>
+<header class="s41cdb95">
+  <div class="s73f8009 sc0b118d">
+    <a class="s136bf07" href="/">The Coin Wire</a>
+    <p class="s275f137">Crypto moves, protocols and policy</p>
+  </div>
+</header>
+
+<main id="main">
+<article class="s73f8009 s3d33b4c">
+  <div class="s6467b8e">
+    <header class="sf2736e8">
+      <h1>OP_RETURN data stays outside Bitcoin’s spendable UTXOs</h1>
+<p class="s49052b3">How does OP_RETURN store data in a Bitcoin transaction? It pushes bytes into an unspendable output, with relay policy, transaction size and fees setting practical limits.</p>      <p class="s8a437af s4327f24"><span>By The Coin Wire Editorial</span><time datetime="2026-11-30T09:36:37+00:00">Nov 30, 2026 · 09:36 UTC</time><span>5 min read</span></p>
+    </header>
+<figure class="sa67c37c"><img width="1200" height="630" fetchpriority="high" class="sbc2bd0b" src="/assets/covers/op-return-data-stays-outside-bitcoins-spendable-utxos.jpg" alt="OP_RETURN data stays outside Bitcoin’s spendable UTXOs"></figure>    <div class="s2d06d8e"><p>OP_RETURN stores data in a Bitcoin transaction by placing bytes in an output’s scriptPubKey after the OP_RETURN opcode, making the output provably unspendable. Because script execution stops at OP_RETURN, nodes do not add that output to the UTXO set, even though the transaction bytes remain in the blockchain.</p>
+<p>That trade-off is useful when a protocol needs a permanent, publicly readable record without creating another spendable output for every record. TeleSwap is a decentralized bridge and swap service that uses on-chain transaction details to coordinate Bitcoin deposits with activity on other chains; its Bitcoin deposits put the EVM recipient and chain in OP_RETURN for the bridge contract to parse. The <a href="https://teleswap.net" rel="noopener">TeleSwap</a> background adds context for how a bridge can use those bytes as instructions for its own verification process.</p>
+<h2>What does OP_RETURN store in a Bitcoin transaction?</h2>
+<p>An OP_RETURN output stores a byte sequence in its scriptPubKey, the locking script normally used to define how an output can be spent. The script begins with OP_RETURN, followed by a push instruction and the data. In a constructed illustration, <em>6a 04 74 65 73 74</em> means OP_RETURN, push four bytes, then the bytes for “test.” The data is not a Bitcoin address or a separate transaction field; it is part of the output script recorded in the transaction.</p>
+<p>The bytes can represent a protocol tag, identifier, commitment or other data a reader knows how to interpret. OP_RETURN itself does not define what those bytes mean. A bridge or other application needs its own rules to recognize and parse them.</p>
+<h2>Why is an OP_RETURN output unspendable?</h2>
+<p>An OP_RETURN output is unspendable because executing its script reaches an opcode that immediately fails. There is no later condition or secret that can make the output spendable. Nodes can identify the output from the start of its scriptPubKey and skip it when maintaining the UTXO set.</p>
+<p>That matters for long-term node storage. A normal output remains in the UTXO set until it is spent, so data disguised as a fake address can leave an unspendable entry there indefinitely. OP_RETURN provides a clearer signal: keep the transaction in the blockchain, but do not carry its output forward as a coin that might be spent. A node may prune old block files under its own storage settings, but pruning changes that node’s local copy; it does not erase the confirmed transaction from the blockchain history maintained elsewhere.</p>
+<p>Consider a constructed illustration: before an OP_RETURN output is added, a transaction has its usual payment outputs. After adding one, those payment outputs can stay the same, but the transaction gains another output containing the data and takes more space. The added output does not create a spendable balance because the script cannot be satisfied.</p>
+<h2>How much data fits after OP_RETURN?</h2>
+<p>The practical limit depends on relay policy, not a single Bitcoin consensus limit for OP_RETURN data. For years, Bitcoin Core’s default relay policy capped the data payload at 80 bytes. That payload needs script overhead too: a push of up to 75 bytes can use a one-byte length opcode, while pushes above 75 bytes need OP_PUSHDATA1 and a following length byte.</p>
+<p>Bitcoin Core 30 raised the default <em>-datacarriersize</em> setting to 100,000, effectively allowing data up to the transaction-size limit, and permits multiple data-carrier outputs under the shared limit. That is a default policy change, not a change to the rules for valid blocks. Node operators can configure different relay policies, so an output accepted by one node may not be relayed by another. A miner can still include a consensus-valid transaction that a node’s local policy would not relay.</p>
+<h2>Do OP_RETURN outputs cost extra fees?</h2>
+<p>OP_RETURN data costs fees because it adds bytes to the transaction, and transaction fees are paid according to the transaction’s virtual size and fee rate. A larger payload generally means a larger transaction and a higher fee at the same rate. The output usually carries zero satoshis, so its cost is the extra transaction space rather than a payment locked in the output.</p>
+<p>For a small protocol marker, that overhead may be modest; for a larger payload, the fee and competition for block space matter more. The fee rate can change with demand, so there is no fixed price per byte that applies to every transaction. The deciding factors are payload size, transaction structure and the rate the sender chooses to pay.</p>
+<h2>What is the difference between OP_RETURN and inscriptions?</h2>
+<p>OP_RETURN places data in an output script, while Ordinals inscriptions place their content in a Taproot spend’s witness data. Both can leave data in transaction history, but they use different parts of a transaction and have different fee effects. Witness data receives a discount in Bitcoin’s virtual-size accounting, while an OP_RETURN output adds bytes to the non-witness transaction structure.</p>
+<p>OP_RETURN’s defining trade-off is simple: the output is deliberately unspendable and excluded from the UTXO set, but the record still occupies blockchain space. An inscription uses a spend path and witness data rather than a data-carrier output. Neither method makes the on-chain data executable as a Bitcoin smart contract.</p>
+<h2>Can OP_RETURN data be deleted from the blockchain?</h2>
+<p>Confirmed OP_RETURN data cannot be selectively deleted from the blockchain by its sender. Once a transaction is included in a block, the data remains part of that block’s history under Bitcoin’s consensus rules. A node operator may prune old blocks from local storage, but that only removes the node’s local copy; other nodes and archival services may still retain it.</p>
+<p>For readers, the useful distinction is between a permanent record and a spendable coin. OP_RETURN gives protocols a way to publish bytes in a transaction while keeping those bytes out of the UTXO set, because the opcode makes the output provably unspendable. The practical limits to watch are each node’s relay policy and the fee for the transaction space used.</p></div>
+    <aside class="sed6d416">
+      <h2 class="sbeb5acb">Related coverage</h2>
+      <ul class="s5ae0a65 seafdcec">
+<li class="sc1f35f8"><a class="s48db07b" href="/binance-begins-closing-affected-eu-accounts-after-mica-setback/">Binance begins closing affected EU accounts after MiCA setback</a></li><li class="sc1f35f8"><a class="s48db07b" href="/how-to-move-recovered-crypto-to-the-right-network-with-a-bridge/">How to Move Recovered Crypto to the Right Network With a Bridge</a></li><li class="sc1f35f8"><a class="s48db07b" href="/wlfi-halves-as-world-liberty-shores-up-token-backed-loan/">WLFI halves as World Liberty shores up token-backed loan</a></li><li class="sc1f35f8"><a class="s48db07b" href="/nvidias-290m-crypto-disclosure-deal-still-needs-court-approval/">Nvidia’s $290M crypto disclosure deal still needs court approval</a></li>      </ul>
+    </aside>
+  </div>
+</article>
+</main>
+
+<footer class="s3edd5fd">
+  <div class="s73f8009 sac49ac1">
+    <p class="s3094be9">The Coin Wire</p>
+    <nav class="sf5cfcf5" aria-label="Site"><a href="/">Home</a><a href="/about/">About us</a><a href="/privacy/">Privacy policy</a><a href="/archive/">All articles</a><a href="/editorial-policy/">Editorial policy</a></nav>
+    <p class="s3c435f0">Independent crypto coverage, for information only.</p>
+    <p class="s8a1bb45">© 2026 The Coin Wire</p>
+  </div>
+</footer>
+</body>
+</html>
