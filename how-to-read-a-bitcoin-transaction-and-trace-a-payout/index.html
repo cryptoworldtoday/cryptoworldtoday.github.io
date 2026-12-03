@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en-US" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Read a Bitcoin Transaction on a Block Explorer</title>
+<meta name="description" content="Read a Bitcoin transaction’s inputs, outputs, fee and confirmations to trace a payment and see whether its output was later spent.">
+<link rel="canonical" href="https://cryptoworldtoday.github.io/how-to-read-a-bitcoin-transaction-and-trace-a-payout/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#ffffff">
+<meta name="author" content="The Coin Wire Editorial"><meta property="og:type" content="article">
+<meta property="og:site_name" content="The Coin Wire">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="How to Read a Bitcoin Transaction and Trace a Payout">
+<meta property="og:description" content="Read a Bitcoin transaction’s inputs, outputs, fee and confirmations to trace a payment and see whether its output was later spent.">
+<meta property="og:url" content="https://cryptoworldtoday.github.io/how-to-read-a-bitcoin-transaction-and-trace-a-payout/">
+<meta property="og:image" content="https://cryptoworldtoday.github.io/assets/covers/how-to-read-a-bitcoin-transaction-and-trace-a-payout-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How to Read a Bitcoin Transaction and Trace a Payout"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Read a Bitcoin Transaction and Trace a Payout">
+<meta name="twitter:description" content="Read a Bitcoin transaction’s inputs, outputs, fee and confirmations to trace a payment and see whether its output was later spent.">
+<meta property="article:published_time" content="2026-12-03T17:22:12+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@700&amp;family=Inter:wght@400;500;600;700&amp;family=Martian+Mono:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="/assets/saff387dd05.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Coin Wire" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://cryptoworldtoday.github.io/how-to-read-a-bitcoin-transaction-and-trace-a-payout/#webpage",
+      "url": "https://cryptoworldtoday.github.io/how-to-read-a-bitcoin-transaction-and-trace-a-payout/",
+      "name": "How to Read a Bitcoin Transaction on a Block Explorer",
+      "isPartOf": {
+        "@id": "https://cryptoworldtoday.github.io/#website"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://cryptoworldtoday.github.io/how-to-read-a-bitcoin-transaction-and-trace-a-payout/#article",
+      "headline": "How to Read a Bitcoin Transaction and Trace a Payout",
+      "isAccessibleForFree": true,
+      "description": "Read a Bitcoin transaction’s inputs, outputs, fee and confirmations to trace a payment and see whether its output was later spent.",
+      "datePublished": "2026-12-03T17:22:12+00:00",
+      "dateModified": "2026-12-03T17:22:12+00:00",
+      "url": "https://cryptoworldtoday.github.io/how-to-read-a-bitcoin-transaction-and-trace-a-payout/",
+      "mainEntityOfPage": {
+        "@id": "https://cryptoworldtoday.github.io/how-to-read-a-bitcoin-transaction-and-trace-a-payout/#webpage"
+      },
+      "inLanguage": "en-US",
+      "author": {
+        "@id": "https://cryptoworldtoday.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://cryptoworldtoday.github.io/#org"
+      },
+      "wordCount": 774,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoworldtoday.github.io/assets/covers/how-to-read-a-bitcoin-transaction-and-trace-a-payout-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoworldtoday.github.io/assets/covers/how-to-read-a-bitcoin-transaction-and-trace-a-payout-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoworldtoday.github.io/assets/covers/how-to-read-a-bitcoin-transaction-and-trace-a-payout-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cryptoworldtoday.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to Read a Bitcoin Transaction and Trace a Payout",
+          "item": "https://cryptoworldtoday.github.io/how-to-read-a-bitcoin-transaction-and-trace-a-payout/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://cryptoworldtoday.github.io/#org",
+      "name": "The Coin Wire",
+      "url": "https://cryptoworldtoday.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cryptoworldtoday.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cryptoworldtoday.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://cryptoworldtoday.github.io/editorial-policy/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://cryptoworldtoday.github.io/#website",
+      "name": "The Coin Wire",
+      "url": "https://cryptoworldtoday.github.io/",
+      "publisher": {
+        "@id": "https://cryptoworldtoday.github.io/#org"
+      },
+      "inLanguage": "en-US",
+      "description": "Crypto news on Bitcoin, Ethereum, DeFi, stablecoins, exchanges, regulation and protocol upgrades: what changed, and what comes next."
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s9b3a437" href="#main">Jump to content</a>
+<header class="s41cdb95">
+  <div class="s73f8009 sc0b118d">
+    <a class="s136bf07" href="/">The Coin Wire</a>
+    <p class="s275f137">Crypto moves, protocols and policy</p>
+  </div>
+</header>
+
+<main id="main">
+<article class="s73f8009 s3d33b4c">
+  <div class="s6467b8e">
+    <header class="sf2736e8">
+      <h1>How to Read a Bitcoin Transaction and Trace a Payout</h1>
+<p class="s49052b3">Read a Bitcoin transaction’s inputs, outputs, fee and confirmations to trace a payment and see whether its output was later spent.</p>      <p class="s8a437af s4327f24"><span>By The Coin Wire Editorial</span><time datetime="2026-12-03T17:22:12+00:00">Dec 3, 2026 · 17:22 UTC</time><span>4 min read</span></p>
+    </header>
+<figure class="sa67c37c"><img width="1200" height="630" fetchpriority="high" class="sbc2bd0b" src="/assets/covers/how-to-read-a-bitcoin-transaction-and-trace-a-payout.jpg" alt="How to Read a Bitcoin Transaction and Trace a Payout"></figure>    <div class="s2d06d8e"><p>Open the Bitcoin transaction by its txid, then read its inputs, outputs, fee and confirmation status. A transaction can spend several earlier outputs and create several new ones, so its total value is not necessarily one payment.</p>
+<p>Start with the txid, the transaction’s unique identifier, copied from a wallet or record. Paste it into a Bitcoin block explorer’s search box and open the matching transaction. The details page shows funds coming in, funds going out and the transaction’s place in the Bitcoin blockchain.</p>
+<h2>How do you read a Bitcoin transaction’s inputs and outputs?</h2>
+<p>Inputs are the earlier Bitcoin outputs a transaction spends; outputs are the new destinations and amounts it creates. Bitcoin uses the UTXO model: each unspent transaction output is a discrete amount of bitcoin that can be spent as an input in a later transaction.</p>
+<p>On the transaction page, expand the inputs and note the previous transaction and output each one refers to. Their values add up to the total input. This is where the funds entering the transaction came from; an input can represent part of a prior payment or a wallet’s change from an earlier spend.</p>
+<p>Then review the outputs one by one. Each has a value and a destination script, the instructions that determine how the output can be spent. Explorers often display a readable address for common destination scripts. Compare the amounts and destinations with the payment you are trying to trace.</p>
+<p>RenBridge could batch several renBTC burns into one Bitcoin payout transaction, with a separate output for each payout. That makes the transaction total a poor guide to any one recipient’s payment: identify the output with the destination and amount that match the payment record. A <a href="https://cryptoworldtoday.github.io/bitcoin-change-outputs-where-the-leftover-btc-goes/">RenBridge change output</a> can also appear among the destinations when the transaction returns leftover bitcoin to its sender.</p>
+<p>In a hypothetical payout, the explorer shows three outputs. One is 0.004 BTC to the address in your record; the other two belong to separate payouts. Select the 0.004 BTC output and record its position in the list, often shown as an output index or “vout.” You have now identified the specific payment to follow, rather than treating all three as one transfer.</p>
+<h2>How do you check a Bitcoin transaction’s fee and confirmation status?</h2>
+<p>The fee is the total value of the inputs minus the total value of the outputs. In the hypothetical transaction, inputs total 0.010 BTC and outputs total 0.0095 BTC, so the fee is 0.0005 BTC. That difference is the fee paid for this transaction as a whole; it is not an extra amount attached to each output.</p>
+<p>Check the status and confirmation count near the top of the transaction page. A confirmation means the transaction has been included in a block. Zero confirmations means it has not yet appeared in a block; a growing count means more blocks have been added after the one containing it. Use the explorer’s current status and count to tell whether it is confirmed at the time you check.</p>
+<p>For the hypothetical payout, the transaction page shows a confirmation count above zero. That establishes that the payout transaction has been included in a block. The count describes the transaction’s place in the chain; it does not identify which of its outputs belongs to a particular recipient.</p>
+<h2>How can you tell whether a Bitcoin payment output was spent?</h2>
+<p>An output’s future status is not labeled on the transaction that created it. To find out whether the payment was spent, open the chosen output and look for a later transaction that uses it as an input. The output is unspent if no spending transaction appears; once spent, the later transaction shows where its value went next.</p>
+<p>Return to the hypothetical 0.004 BTC payout and open that exact output. The explorer links it to the transaction that created it and, if spent, to a later transaction that lists it as an input. That later page shows the new outputs, so you can continue tracing the funds. Stop when you have confirmed the destination and amount, then checked whether that output appears as an input in a later transaction.</p>
+<h2>Bitcoin transaction details to understand</h2>
+<h3>What do inputs and outputs mean in a Bitcoin transaction?</h3>
+<p>Inputs spend earlier outputs, and outputs create new destinations with specified amounts. A single transaction can combine multiple inputs and create multiple outputs, which is why tracing one payment means locating its particular output.</p>
+<h3>How can I tell whether a Bitcoin transaction is confirmed?</h3>
+<p>Read the status and confirmation count on the transaction page. A count above zero means the transaction is included in a block; the count increases as later blocks are added.</p></div>
+    <aside class="sed6d416">
+      <h2 class="sbeb5acb">Related coverage</h2>
+      <ul class="s5ae0a65 seafdcec">
+<li class="sc1f35f8"><a class="s48db07b" href="/how-to-get-tron-energy-back-after-unstaking-trx/">How to get TRON Energy back after unstaking TRX</a></li><li class="sc1f35f8"><a class="s48db07b" href="/eba-flags-weak-activity-across-eu-stablecoins/">EBA flags weak activity across EU stablecoins</a></li><li class="sc1f35f8"><a class="s48db07b" href="/wlfi-falls-52-as-world-liberty-shores-up-token-backed-loan/">WLFI falls 52% as World Liberty shores up token-backed loan</a></li><li class="sc1f35f8"><a class="s48db07b" href="/binance-wins-bhutan-in-principle-approval-for-asia-hub/">Binance wins Bhutan in-principle approval for Asia hub</a></li>      </ul>
+    </aside>
+  </div>
+</article>
+</main>
+
+<footer class="s3edd5fd">
+  <div class="s73f8009 sac49ac1">
+    <p class="s3094be9">The Coin Wire</p>
+    <nav class="sf5cfcf5" aria-label="Site"><a href="/">Home</a><a href="/about/">About us</a><a href="/privacy/">Privacy policy</a><a href="/archive/">All articles</a><a href="/editorial-policy/">Editorial policy</a></nav>
+    <p class="s3c435f0">Independent crypto coverage, for information only.</p>
+    <p class="s8a1bb45">© 2026 The Coin Wire</p>
+  </div>
+</footer>
+</body>
+</html>
