@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en-US" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why did my SushiSwap swap fail? Receipt diagnosis</title>
+<meta name="description" content="A confirmed SushiSwap swap can still revert at execution; use its receipt and available revert data to identify the cause before retrying.">
+<link rel="canonical" href="https://cryptoworldtoday.github.io/why-did-my-sushiswap-swap-fail-after-confirmation/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#ffffff">
+<meta name="author" content="The Coin Wire Editorial"><meta property="og:type" content="article">
+<meta property="og:site_name" content="The Coin Wire">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Why did my SushiSwap swap fail? After confirmation">
+<meta property="og:description" content="A confirmed SushiSwap swap can still revert at execution; use its receipt and available revert data to identify the cause before retrying.">
+<meta property="og:url" content="https://cryptoworldtoday.github.io/why-did-my-sushiswap-swap-fail-after-confirmation/">
+<meta property="og:image" content="https://cryptoworldtoday.github.io/assets/covers/why-did-my-sushiswap-swap-fail-after-confirmation-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Why did my SushiSwap swap fail? After confirmation"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Why did my SushiSwap swap fail? After confirmation">
+<meta name="twitter:description" content="A confirmed SushiSwap swap can still revert at execution; use its receipt and available revert data to identify the cause before retrying.">
+<meta property="article:published_time" content="2026-12-04T03:29:25+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@700&amp;family=Inter:wght@400;500;600;700&amp;family=Martian+Mono:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="/assets/saff387dd05.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Coin Wire" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://cryptoworldtoday.github.io/why-did-my-sushiswap-swap-fail-after-confirmation/#webpage",
+      "url": "https://cryptoworldtoday.github.io/why-did-my-sushiswap-swap-fail-after-confirmation/",
+      "name": "Why did my SushiSwap swap fail? Receipt diagnosis",
+      "isPartOf": {
+        "@id": "https://cryptoworldtoday.github.io/#website"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://cryptoworldtoday.github.io/why-did-my-sushiswap-swap-fail-after-confirmation/#article",
+      "headline": "Why did my SushiSwap swap fail? After confirmation",
+      "isAccessibleForFree": true,
+      "description": "A confirmed SushiSwap swap can still revert at execution; use its receipt and available revert data to identify the cause before retrying.",
+      "datePublished": "2026-12-04T03:29:25+00:00",
+      "dateModified": "2026-12-04T03:29:25+00:00",
+      "url": "https://cryptoworldtoday.github.io/why-did-my-sushiswap-swap-fail-after-confirmation/",
+      "mainEntityOfPage": {
+        "@id": "https://cryptoworldtoday.github.io/why-did-my-sushiswap-swap-fail-after-confirmation/#webpage"
+      },
+      "inLanguage": "en-US",
+      "author": {
+        "@id": "https://cryptoworldtoday.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://cryptoworldtoday.github.io/#org"
+      },
+      "wordCount": 821,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoworldtoday.github.io/assets/covers/why-did-my-sushiswap-swap-fail-after-confirmation-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoworldtoday.github.io/assets/covers/why-did-my-sushiswap-swap-fail-after-confirmation-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoworldtoday.github.io/assets/covers/why-did-my-sushiswap-swap-fail-after-confirmation-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cryptoworldtoday.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Why did my SushiSwap swap fail? After confirmation",
+          "item": "https://cryptoworldtoday.github.io/why-did-my-sushiswap-swap-fail-after-confirmation/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://cryptoworldtoday.github.io/#org",
+      "name": "The Coin Wire",
+      "url": "https://cryptoworldtoday.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cryptoworldtoday.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cryptoworldtoday.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://cryptoworldtoday.github.io/editorial-policy/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://cryptoworldtoday.github.io/#website",
+      "name": "The Coin Wire",
+      "url": "https://cryptoworldtoday.github.io/",
+      "publisher": {
+        "@id": "https://cryptoworldtoday.github.io/#org"
+      },
+      "inLanguage": "en-US",
+      "description": "Crypto news on Bitcoin, Ethereum, DeFi, stablecoins, exchanges, regulation and protocol upgrades: what changed, and what comes next."
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s9b3a437" href="#main">Jump to content</a>
+<header class="s41cdb95">
+  <div class="s73f8009 sc0b118d">
+    <a class="s136bf07" href="/">The Coin Wire</a>
+    <p class="s275f137">Crypto moves, protocols and policy</p>
+  </div>
+</header>
+
+<main id="main">
+<article class="s73f8009 s3d33b4c">
+  <div class="s6467b8e">
+    <header class="sf2736e8">
+      <h1>Why did my SushiSwap swap fail? After confirmation</h1>
+<p class="s49052b3">A confirmed SushiSwap swap can still revert at execution; use its receipt and available revert data to identify the cause before retrying.</p>      <p class="s8a437af s4327f24"><span>By The Coin Wire Editorial</span><time datetime="2026-12-04T03:29:25+00:00">Dec 4, 2026 · 03:29 UTC</time><span>5 min read</span></p>
+    </header>
+<figure class="sa67c37c"><img width="1200" height="630" fetchpriority="high" class="sbc2bd0b" src="/assets/covers/why-did-my-sushiswap-swap-fail-after-confirmation.jpg" alt="Why did my SushiSwap swap fail? After confirmation"></figure>    <div class="s2d06d8e"><p>A SushiSwap swap can fail after wallet confirmation because confirmation submits the transaction, while on-chain execution can still revert when its conditions are not met.</p>
+<h2>Start with the receipt, not the wallet prompt</h2>
+<p>Wallet confirmation authorizes submission; the transaction receipt records whether the included transaction succeeded. Find the submitted swap hash in your wallet’s transaction history, then inspect its receipt on the relevant EVM network. A transaction that is still pending has no final execution status, so wait for inclusion before diagnosing a revert.</p>
+<p>SushiSwap gives traders a place to <a href="https://sushiswap.co" rel="noopener">swap tokens on sushiswap</a>, which makes its swap transaction the one to trace from confirmation through execution. For an included transaction, EIP-658 defines receipt status 0 as failure and status 1 as success. A status of 0 establishes that execution failed; locating the failing call requires revert data or a trace when either is available.</p>
+<p>That distinction matters because the receipt and the revert data answer different questions. The receipt settles whether the transaction succeeded. Revert data may identify a contract’s reason for stopping, while a trace can show where execution reached the failure. If neither is available, the status still confirms failure, but the cause has to be narrowed down from the transaction inputs and conditions.</p>
+<h2>Match the revert to its likely cause</h2>
+<p>An output constraint is a common cause of a swap reverting after confirmation. The transaction executes against on-chain conditions at inclusion, which can differ from the quote you saw earlier. Slippage is the difference between the quoted result and the execution result. If the result falls below the transaction’s minimum output, the swap reverts rather than completing at that lower amount.</p>
+<p>The tell-tale sign is revert data referring to minimum output or a transaction whose expected output no longer fits the amount it required. Refresh the quote before retrying and compare the current expected result with the transaction’s output constraint. Reconsider the tolerance only after seeing that this is the condition that failed: a wider tolerance can allow a larger difference between quote and execution, but it also accepts a less favorable result.</p>
+<p>Transfer-tax behavior can also push the received amount below the minimum output. A token may deduct a transfer tax from the amount sent or received, so the amount that reaches the recipient can be lower than the pool’s apparent output. That tax reduces proceeds separately from the pool’s trading charges. Look for a transfer-tax indication in available revert data or trace information, and account for the token’s behavior when refreshing the quote and setting a new output constraint. Increasing tolerance without accounting for the tax can leave the transaction with the same failure condition.</p>
+<p>An allowance or spendable-balance problem points to a different fix. Revert data may identify a failed token transfer or insufficient allowance; the wallet’s token balance can also show whether enough tokens remain available to spend. Compare the allowance and spendable balance with the transaction’s input amount, accounting for any other pending transactions that may use the same funds. Correct the specific shortage or authorization issue, then retry with the intended input.</p>
+<p>Gas exhaustion is another distinct failure. A transaction can run out of gas before the swap finishes, and its receipt will still show status 0. A trace, when available, can reveal that execution stopped after consuming the transaction’s gas limit. Review the gas limit and the failure point before resubmitting; raising it is relevant only when the evidence indicates exhaustion. More gas will not fix a minimum-output, tax, balance or allowance failure.</p>
+<p>If none of these signs fits, compare the transaction’s call details and available trace against the token and router calls it attempted. A failed receipt proves the swap did not complete, but it cannot name the failing condition by itself. Preserve the hash and relevant transaction details while investigating; retrying unchanged can reproduce the same revert and consume gas again.</p>
+<h2>What traders ask after a failed swap</h2>
+<h3>Why was I charged gas for a failed swap?</h3>
+<p>A failed included transaction still uses network computation, so the network charges for the gas it consumed even though the swap reverted. The receipt records the failed execution; its gas information helps distinguish a transaction that stopped early from one that exhausted its limit.</p>
+<h3>How do I replace a pending swap using the same nonce?</h3>
+<p>A pending transaction has not reached final execution status. A replacement uses the same account nonce and must be submitted under the network’s replacement rules; the wallet’s transaction flow determines the available replacement action. Review the original transaction first so the replacement reflects the intended input and output conditions.</p>
+<h3>What if the source transaction succeeded but my cross-chain swap is incomplete?</h3>
+<p>A successful source-chain receipt establishes that the source transaction completed on that chain. A cross-chain transfer has additional steps beyond that transaction, so inspect its transfer status and destination-side progress separately. The source receipt alone cannot diagnose a delay or failure on another chain.</p></div>
+    <aside class="sed6d416">
+      <h2 class="sbeb5acb">Related coverage</h2>
+      <ul class="s5ae0a65 seafdcec">
+<li class="sc1f35f8"><a class="s48db07b" href="/how-to-read-a-bitcoin-transaction-and-trace-a-payout/">How to Read a Bitcoin Transaction and Trace a Payout</a></li><li class="sc1f35f8"><a class="s48db07b" href="/how-to-get-tron-energy-back-after-unstaking-trx/">How to get TRON Energy back after unstaking TRX</a></li><li class="sc1f35f8"><a class="s48db07b" href="/eba-flags-weak-activity-across-eu-stablecoins/">EBA flags weak activity across EU stablecoins</a></li><li class="sc1f35f8"><a class="s48db07b" href="/wlfi-falls-52-as-world-liberty-shores-up-token-backed-loan/">WLFI falls 52% as World Liberty shores up token-backed loan</a></li>      </ul>
+    </aside>
+  </div>
+</article>
+</main>
+
+<footer class="s3edd5fd">
+  <div class="s73f8009 sac49ac1">
+    <p class="s3094be9">The Coin Wire</p>
+    <nav class="sf5cfcf5" aria-label="Site"><a href="/">Home</a><a href="/about/">About us</a><a href="/privacy/">Privacy policy</a><a href="/archive/">All articles</a><a href="/editorial-policy/">Editorial policy</a></nav>
+    <p class="s3c435f0">Independent crypto coverage, for information only.</p>
+    <p class="s8a1bb45">© 2026 The Coin Wire</p>
+  </div>
+</footer>
+</body>
+</html>
