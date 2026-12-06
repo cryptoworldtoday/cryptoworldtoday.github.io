@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en-US" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to check token vesting schedules on Solana</title>
+<meta name="description" content="Trace a Solana mint to its vesting contract, read the release settings, and record the next unlock in UTC.">
+<link rel="canonical" href="https://cryptoworldtoday.github.io/how-to-check-a-solana-tokens-vesting-schedule-before-the-next-unlock/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#ffffff">
+<meta name="author" content="The Coin Wire Editorial"><meta property="og:type" content="article">
+<meta property="og:site_name" content="The Coin Wire">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="How to Check a Solana Token’s Vesting Schedule Before the Next Unlock">
+<meta property="og:description" content="Trace a Solana mint to its vesting contract, read the release settings, and record the next unlock in UTC.">
+<meta property="og:url" content="https://cryptoworldtoday.github.io/how-to-check-a-solana-tokens-vesting-schedule-before-the-next-unlock/">
+<meta property="og:image" content="https://cryptoworldtoday.github.io/assets/covers/how-to-check-a-solana-tokens-vesting-schedule-before-the-next-unlock-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How to Check a Solana Token’s Vesting Schedule Before the Next Unlock"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Check a Solana Token’s Vesting Schedule Before the Next Unlock">
+<meta name="twitter:description" content="Trace a Solana mint to its vesting contract, read the release settings, and record the next unlock in UTC.">
+<meta property="article:published_time" content="2026-12-06T08:08:48+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@700&amp;family=Inter:wght@400;500;600;700&amp;family=Martian+Mono:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="/assets/saff387dd05.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Coin Wire" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://cryptoworldtoday.github.io/how-to-check-a-solana-tokens-vesting-schedule-before-the-next-unlock/#webpage",
+      "url": "https://cryptoworldtoday.github.io/how-to-check-a-solana-tokens-vesting-schedule-before-the-next-unlock/",
+      "name": "How to check token vesting schedules on Solana",
+      "isPartOf": {
+        "@id": "https://cryptoworldtoday.github.io/#website"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://cryptoworldtoday.github.io/how-to-check-a-solana-tokens-vesting-schedule-before-the-next-unlock/#article",
+      "headline": "How to Check a Solana Token’s Vesting Schedule Before the Next Unlock",
+      "isAccessibleForFree": true,
+      "description": "Trace a Solana mint to its vesting contract, read the release settings, and record the next unlock in UTC.",
+      "datePublished": "2026-12-06T08:08:48+00:00",
+      "dateModified": "2026-12-06T08:08:48+00:00",
+      "url": "https://cryptoworldtoday.github.io/how-to-check-a-solana-tokens-vesting-schedule-before-the-next-unlock/",
+      "mainEntityOfPage": {
+        "@id": "https://cryptoworldtoday.github.io/how-to-check-a-solana-tokens-vesting-schedule-before-the-next-unlock/#webpage"
+      },
+      "inLanguage": "en-US",
+      "author": {
+        "@id": "https://cryptoworldtoday.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://cryptoworldtoday.github.io/#org"
+      },
+      "wordCount": 820,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoworldtoday.github.io/assets/covers/how-to-check-a-solana-tokens-vesting-schedule-before-the-next-unlock-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoworldtoday.github.io/assets/covers/how-to-check-a-solana-tokens-vesting-schedule-before-the-next-unlock-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoworldtoday.github.io/assets/covers/how-to-check-a-solana-tokens-vesting-schedule-before-the-next-unlock-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cryptoworldtoday.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to Check a Solana Token’s Vesting Schedule Before the Next Unlock",
+          "item": "https://cryptoworldtoday.github.io/how-to-check-a-solana-tokens-vesting-schedule-before-the-next-unlock/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://cryptoworldtoday.github.io/#org",
+      "name": "The Coin Wire",
+      "url": "https://cryptoworldtoday.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cryptoworldtoday.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cryptoworldtoday.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://cryptoworldtoday.github.io/editorial-policy/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://cryptoworldtoday.github.io/#website",
+      "name": "The Coin Wire",
+      "url": "https://cryptoworldtoday.github.io/",
+      "publisher": {
+        "@id": "https://cryptoworldtoday.github.io/#org"
+      },
+      "inLanguage": "en-US",
+      "description": "Crypto news on Bitcoin, Ethereum, DeFi, stablecoins, exchanges, regulation and protocol upgrades: what changed, and what comes next."
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s9b3a437" href="#main">Jump to content</a>
+<header class="s41cdb95">
+  <div class="s73f8009 sc0b118d">
+    <a class="s136bf07" href="/">The Coin Wire</a>
+    <p class="s275f137">Crypto moves, protocols and policy</p>
+  </div>
+</header>
+
+<main id="main">
+<article class="s73f8009 s3d33b4c">
+  <div class="s6467b8e">
+    <header class="sf2736e8">
+      <h1>How to Check a Solana Token’s Vesting Schedule Before the Next Unlock</h1>
+<p class="s49052b3">Trace a Solana mint to its vesting contract, read the release settings, and record the next unlock in UTC.</p>      <p class="s8a437af s4327f24"><span>By The Coin Wire Editorial</span><time datetime="2026-12-06T08:08:48+00:00">Dec 6, 2026 · 08:08 UTC</time><span>5 min read</span></p>
+    </header>
+<figure class="sa67c37c"><img width="1200" height="630" fetchpriority="high" class="sbc2bd0b" src="/assets/covers/how-to-check-a-solana-tokens-vesting-schedule-before-the-next-unlock.jpg" alt="How to Check a Solana Token’s Vesting Schedule Before the Next Unlock"></figure>    <div class="s2d06d8e"><p>To check a Solana token’s vesting schedule before the next unlock, trace the mint address to the token’s vesting contract, read its cliff and release settings, then record the next UTC release time and amount. An advertised date only matters when the contract evidence supports it.</p>
+<p>The contract is the enforceable version of a tokenomics table. Tokens can sit in a funded contract for months, release gradually, or stay locked because a cancellation permission lets the sender pull them back. On Solana this is often a Streamflow contract, and every parameter is public.</p>
+<h2>Start from the mint address, not the token name</h2>
+<p>Every check starts with the mint address. Names and symbols can be copied by a second token, and a dashboard search can land on a lookalike. The mint is the only identifier that maps to one supply and one set of authorities.</p>
+<p>A RugCheck report is the risk screen that turns a Solana mint into a short list of red flags before you trade. It gives you the mint address plus the holder, liquidity and authority context, but it does not print release schedules. Carry the mint from that report into the vesting investigation.</p>
+<h2>Trace the mint to its vesting contract</h2>
+<p>Some projects publish a vesting contract directly in their docs. When they do not, search the mint on Solscan: token accounts controlled by a contract, with a large balance and noncirculating status, are the candidates. You need the contract address, not just the token page. Have the project’s allocation table open before you start, because the contract only matters when it matches the disclosed allocation.</p>
+<ol>
+<li>Locate the vesting contract. A project’s allocation page usually names a Streamflow contract or a contract address. If it does not, look through the mint’s Solscan token accounts for a large balance held by a contract. The output of this step is one address that controls the tokens.</li>
+<li>Match the contract to the project’s disclosure. Check that the contract holds the same mint, pays to the disclosed recipients, and was funded with the disclosed amount. A contract can be real and belong to a different allocation; if the recipient or amount does not match, stop and ask for the correct address.</li>
+<li>Read cliff, release interval, withdrawn amount and cancellation settings together. The cliff is the first date any tokens can be withdrawn; after that, releases follow the interval. Cancellation is the part most people miss: on Streamflow, the documentation states that cancelling a contract returns unvested tokens to the sender. If that permission is enabled, a fully funded contract can still be pulled back before the tokens reach the market.</li>
+<li>Record the next UTC release and token amount. Contracts store amounts as raw integers. Solana’s getTokenSupply returns supply with decimal precision, so divide the raw number by 10^decimals to get the human-readable figure for the next slice.</li>
+<li>Verify the recorded release against the contract. Re-read the cliff and interval, then confirm the amount matches a scheduled slice rather than an unpaid remainder. When you can point to the contract line that produces the date and amount, the check is done. When you cannot, name the missing evidence and treat the advertised date as unresolved.</li>
+</ol>
+<p>That third reading is the difference between a schedule and a promise. The cliff date tells you the earliest release; the cancellation permission tells you whether the release is still conditional.</p>
+<p>Once the mint, contract and release settings line up, the same evidence is what you carry back to the risk scan. A RugCheck report told you where to look; your contract read tells you what the schedule actually does. Cross-check the same mint at <a href="https://rugcheck.cc" rel="noopener">rugcheck.cc</a> alongside those contract notes, because holder and LP exposure can shift between the report and the release date.</p>
+<p>The most useful position is a one-line unlock note that cites the contract: token, next UTC release time, amount, and the cancellation status that qualifies it. If you cannot write that note, you have still completed the check — the result is unresolved-evidence, and the correct move is to request the vesting contract address before relying on the date.</p>
+<h2>Vesting, liquidity locks and circulating supply</h2>
+<h3>Token vesting vs liquidity locking</h3>
+<p>Vesting and liquidity locking are different ways to keep tokens from being sold. Vesting schedules allocations: a recipient earns the right to withdraw gradually after the cliff. Liquidity locks constrain pool ownership, usually by sending LP tokens into a contract so the owner cannot pull the pool. A vesting schedule does not protect the liquidity pool, and a liquidity lock does not set a release schedule.</p>
+<h3>Token unlock vs circulating supply</h3>
+<p>An unlock makes tokens eligible for withdrawal, which is not the same as them hitting the market. Unlocked tokens can stay in the contract; supply data counts them as existing supply before they move. To know what actually circulated, watch the contract balance on Solscan rather than relying on the unlock date alone.</p></div>
+    <aside class="sed6d416">
+      <h2 class="sbeb5acb">Related coverage</h2>
+      <ul class="s5ae0a65 seafdcec">
+<li class="sc1f35f8"><a class="s48db07b" href="/monad-bridge-vs-exchange-withdrawal-where-the-funds-start/">Monad bridge vs exchange withdrawal: where the funds start</a></li><li class="sc1f35f8"><a class="s48db07b" href="/7-mantle-bridge-options-for-moving-eth-to-base-what-actually-works/">7 Mantle bridge options for moving ETH to Base: what actually works</a></li><li class="sc1f35f8"><a class="s48db07b" href="/how-to-bridge-eth-to-optimism-with-acrossbridge/">How to bridge ETH to Optimism with Acrossbridge</a></li><li class="sc1f35f8"><a class="s48db07b" href="/chainlist-network-fees-why-adding-a-chain-uses-no-gas/">Chainlist network fees: why adding a chain uses no gas</a></li>      </ul>
+    </aside>
+  </div>
+</article>
+</main>
+
+<footer class="s3edd5fd">
+  <div class="s73f8009 sac49ac1">
+    <p class="s3094be9">The Coin Wire</p>
+    <nav class="sf5cfcf5" aria-label="Site"><a href="/">Home</a><a href="/about/">About us</a><a href="/privacy/">Privacy policy</a><a href="/archive/">All articles</a><a href="/editorial-policy/">Editorial policy</a></nav>
+    <p class="s3c435f0">Independent crypto coverage, for information only.</p>
+    <p class="s8a1bb45">© 2026 The Coin Wire</p>
+  </div>
+</footer>
+</body>
+</html>
