@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en-US" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ledger randomness flaw affected Taproot and seven apps</title>
+<meta name="description" content="Ledger’s Dec. 15 postmortem traced a signature flaw to biased Ledger OS randomness and detailed the Dec. 11 fix and migration advice.">
+<link rel="canonical" href="https://cryptoworldtoday.github.io/ledger-traces-taproot-key-risk-to-biased-randomness-in-eight-apps/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#ffffff">
+<meta name="author" content="The Coin Wire Editorial"><meta property="og:type" content="article">
+<meta property="og:site_name" content="The Coin Wire">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Ledger traces Taproot key risk to biased randomness in eight apps">
+<meta property="og:description" content="Ledger’s Dec. 15 postmortem traced a signature flaw to biased Ledger OS randomness and detailed the Dec. 11 fix and migration advice.">
+<meta property="og:url" content="https://cryptoworldtoday.github.io/ledger-traces-taproot-key-risk-to-biased-randomness-in-eight-apps/">
+<meta property="og:image" content="https://cryptoworldtoday.github.io/assets/covers/ledger-traces-taproot-key-risk-to-biased-randomness-in-eight-apps-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ledger traces Taproot key risk to biased randomness in eight apps"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ledger traces Taproot key risk to biased randomness in eight apps">
+<meta name="twitter:description" content="Ledger’s Dec. 15 postmortem traced a signature flaw to biased Ledger OS randomness and detailed the Dec. 11 fix and migration advice.">
+<meta property="article:published_time" content="2026-12-17T13:32:49+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@700&amp;family=Inter:wght@400;500;600;700&amp;family=Martian+Mono:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="/assets/saff387dd05.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Coin Wire" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://cryptoworldtoday.github.io/ledger-traces-taproot-key-risk-to-biased-randomness-in-eight-apps/#webpage",
+      "url": "https://cryptoworldtoday.github.io/ledger-traces-taproot-key-risk-to-biased-randomness-in-eight-apps/",
+      "name": "Ledger randomness flaw affected Taproot and seven apps",
+      "isPartOf": {
+        "@id": "https://cryptoworldtoday.github.io/#website"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "NewsArticle",
+      "@id": "https://cryptoworldtoday.github.io/ledger-traces-taproot-key-risk-to-biased-randomness-in-eight-apps/#article",
+      "headline": "Ledger traces Taproot key risk to biased randomness in eight apps",
+      "isAccessibleForFree": true,
+      "description": "Ledger’s Dec. 15 postmortem traced a signature flaw to biased Ledger OS randomness and detailed the Dec. 11 fix and migration advice.",
+      "datePublished": "2026-12-17T13:32:49+00:00",
+      "dateModified": "2026-12-17T13:32:49+00:00",
+      "url": "https://cryptoworldtoday.github.io/ledger-traces-taproot-key-risk-to-biased-randomness-in-eight-apps/",
+      "mainEntityOfPage": {
+        "@id": "https://cryptoworldtoday.github.io/ledger-traces-taproot-key-risk-to-biased-randomness-in-eight-apps/#webpage"
+      },
+      "inLanguage": "en-US",
+      "author": {
+        "@id": "https://cryptoworldtoday.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://cryptoworldtoday.github.io/#org"
+      },
+      "wordCount": 602,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoworldtoday.github.io/assets/covers/ledger-traces-taproot-key-risk-to-biased-randomness-in-eight-apps-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoworldtoday.github.io/assets/covers/ledger-traces-taproot-key-risk-to-biased-randomness-in-eight-apps-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoworldtoday.github.io/assets/covers/ledger-traces-taproot-key-risk-to-biased-randomness-in-eight-apps-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cryptoworldtoday.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ledger traces Taproot key risk to biased randomness in eight apps",
+          "item": "https://cryptoworldtoday.github.io/ledger-traces-taproot-key-risk-to-biased-randomness-in-eight-apps/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://cryptoworldtoday.github.io/#org",
+      "name": "The Coin Wire",
+      "url": "https://cryptoworldtoday.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cryptoworldtoday.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cryptoworldtoday.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://cryptoworldtoday.github.io/editorial-policy/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://cryptoworldtoday.github.io/#website",
+      "name": "The Coin Wire",
+      "url": "https://cryptoworldtoday.github.io/",
+      "publisher": {
+        "@id": "https://cryptoworldtoday.github.io/#org"
+      },
+      "inLanguage": "en-US",
+      "description": "Crypto news on Bitcoin, Ethereum, DeFi, stablecoins, exchanges, regulation and protocol upgrades: what changed, and what comes next."
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s9b3a437" href="#main">Jump to content</a>
+<header class="s41cdb95">
+  <div class="s73f8009 sc0b118d">
+    <a class="s136bf07" href="/">The Coin Wire</a>
+    <p class="s275f137">Crypto moves, protocols and policy</p>
+  </div>
+</header>
+
+<main id="main">
+<article class="s73f8009 s3d33b4c">
+  <div class="s6467b8e">
+    <header class="sf2736e8">
+      <h1>Ledger traces Taproot key risk to biased randomness in eight apps</h1>
+<p class="s49052b3">Ledger’s Dec. 15 postmortem traced a signature flaw to biased Ledger OS randomness and detailed the Dec. 11 fix and migration advice.</p>      <p class="s8a437af s4327f24"><span>By The Coin Wire Editorial</span><time datetime="2026-12-17T13:32:49+00:00">Dec 17, 2026 · 13:32 UTC</time><span>4 min read</span></p>
+    </header>
+<figure class="sa67c37c"><img width="1200" height="630" fetchpriority="high" class="sbc2bd0b" src="/assets/covers/ledger-traces-taproot-key-risk-to-biased-randomness-in-eight-apps.jpg" alt="Ledger traces Taproot key risk to biased randomness in eight apps"></figure>    <div class="s2d06d8e"><p>Ledger said on Dec. 15, 2026, that a flaw in its operating system’s random-number function could expose private keys used by some Bitcoin Taproot accounts and seven other device apps. In its <a href="https://www.ledger.com/blog-os-randomness-signatures-technical-report" rel="nofollow noopener">technical postmortem</a>, Ledger said the fix shipped on Dec. 11, after its security team received a bug-bounty report on Dec. 10. The <a href="https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465" rel="nofollow noopener">The Block report</a> also noted the distinction between affected signatures and the software update that had already reduced the Taproot risk.</p>
+
+<h2>How did Ledger’s random-number flaw expose signing keys?</h2>
+<p>Ledger’s <code>cx_bn_rng()</code> function returned numbers whose six lowest bits were always 000001, according to the company. Some apps used those numbers directly as signature nonces: one-time values used to create signatures. Each affected signature could therefore leak a small amount of information about the private key. With enough signatures from the same address, an attacker could combine that information to recover the key from signatures already public on the blockchain.</p>
+<p>The bug arose when the function requested 40 random bytes for a 256-bit curve, but the number allocation was rounded up to 64 bytes. The remaining 24 bytes were left at zero. Ledger said the subsequent reduction step, followed by adding one, made the lowest six bits constant. The defect mattered when apps used the result as a Schnorr signing nonce; Ledger said other uses of the function did not have the same effect.</p>
+
+<h2>Which Ledger users and apps were affected?</h2>
+<p>Ledger identified Bitcoin Taproot, Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi and Solar as affected apps. For Bitcoin Taproot, the listed versions were 2.5.1 and earlier on Ledger products other than Nano S, and version 2.2.9 on Nano S. Ledger said other Bitcoin address types and the underlying blockchain protocols were not affected; the problem was in Ledger’s implementation.</p>
+<p>The relevant Bitcoin exposure concerns Taproot accounts that signed transactions using an affected app version. Ledger said users who sent bitcoin from a Taproot account with an app older than 2.6.0 should treat the whole account as potentially at risk and move funds. It also said Secret Recovery Phrases and the hardware true random number generator were not affected. The Block reported Ledger’s estimate of about 1 BTC in transactions consistent with potential exploitation. It also cited Bitquery’s identification of 521 Taproot wallets, with around 8 BTC potentially drained between Dec. 1 and 12, while noting Bitquery could not confirm all transfers were unauthorized or involved Ledger devices.</p>
+
+<h2>What changed with the update, and what remains at risk?</h2>
+<p>Bitcoin app version 2.6.0, released Nov. 12, had already switched to synthetic nonces and added signature checks, following BIP-340 recommendations. Ledger said those changes were general security hardening and were not made in response to the flaw, which it learned about later. The same update reached Nano S on Dec. 11. Ledger’s operating-system fix, released that day with updated device apps, fills the full allocated number with random bytes. It adds protection for new signatures, but does not remove exposure from addresses that signed transactions before the update.</p>
+<p>Ledger advises affected Bitcoin users to update Ledger OS and the Bitcoin app, then move funds to a different account or address; moving them to another address in the same Taproot account is not enough. For holders of Ordinals, inscriptions or Runes, Ledger says to transfer those assets first with an Ordinals-aware wallet to avoid losing them, then move remaining bitcoin. The company says it will run statistical tests on random-number functions and publish results with each future Ledger OS release. Those test reports, available third-party assessments, and further updates to Ledger’s estimate of affected funds are the next signals to watch.</p>
+<h2>Source material</h2>
+<ul><li><a href="https://www.ledger.com/blog-os-randomness-signatures-technical-report" rel="nofollow noopener">technical postmortem</a> — ledger.com</li><li><a href="https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465" rel="nofollow noopener">The Block report</a> — theblock.co</li></ul></div>
+    <aside class="sed6d416">
+      <h2 class="sbeb5acb">Related coverage</h2>
+      <ul class="s5ae0a65 seafdcec">
+<li class="sc1f35f8"><a class="s48db07b" href="/do-i-need-eth-for-gas-on-optimism-after-bridging/">Do I Need ETH for Gas on Optimism After Bridging?</a></li><li class="sc1f35f8"><a class="s48db07b" href="/aave-liquidations-leave-borrower-with-105-306-eth-and-117m-debt/">Aave liquidations leave borrower with 105,306 ETH and $117M debt</a></li><li class="sc1f35f8"><a class="s48db07b" href="/bitcoins-runes-minting-surge-fills-a-record-block-but-pays-miners-80/">Bitcoin’s Runes minting surge fills a record block but pays miners $80</a></li><li class="sc1f35f8"><a class="s48db07b" href="/foundry-users-can-investigate-onchain-activity-alongside-business-reco/">Foundry users can investigate onchain activity alongside business records with Quicknode</a></li>      </ul>
+    </aside>
+  </div>
+</article>
+</main>
+
+<footer class="s3edd5fd">
+  <div class="s73f8009 sac49ac1">
+    <p class="s3094be9">The Coin Wire</p>
+    <nav class="sf5cfcf5" aria-label="Site"><a href="/">Home</a><a href="/about/">About us</a><a href="/privacy/">Privacy policy</a><a href="/archive/">All articles</a><a href="/editorial-policy/">Editorial policy</a></nav>
+    <p class="s3c435f0">Independent crypto coverage, for information only.</p>
+    <p class="s8a1bb45">© 2026 The Coin Wire</p>
+  </div>
+</footer>
+</body>
+</html>
